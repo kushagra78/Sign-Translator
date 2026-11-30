@@ -1,0 +1,62 @@
+{
+  "dataset_path": "C:\\Users\\Kushagra Mittal\\Desktop\\sign translator\\SignBridge-AI\\backend\\ml\\dataset\\asl_landmarks_dataset.csv",
+  "total_samples": 25886,
+  "num_classes": 36,
+  "alphabet_classes": {
+    "A": 1000,
+    "B": 1000,
+    "C": 578,
+    "D": 543,
+    "E": 1000,
+    "F": 1000,
+    "G": 1000,
+    "H": 1000,
+    "I": 1000,
+    "J": 1000,
+    "K": 1000,
+    "L": 1000,
+    "M": 1000,
+    "N": 1000,
+    "O": 477,
+    "P": 575,
+    "Q": 694,
+    "R": 1000,
+    "S": 1000,
+    "T": 1000,
+    "U": 1000,
+    "V": 1000,
+    "W": 1000,
+    "X": 1000,
+    "Y": 1000,
+    "Z": 1000
+  },
+  "digit_classes": {
+    "0": 205,
+    "1": 193,
+    "2": 197,
+    "3": 203,
+    "4": 206,
+    "5": 207,
+    "6": 202,
+    "7": 199,
+    "8": 204,
+    "9": 203
+  },
+  "feature_count": 42,
+  "normalization": "Wrist-relative (landmark 0 origin), aspect-preserved, max-abs scaled to [-1, 1]",
+  "sources": [
+    {
+      "name": "AkramOM606/American-Sign-Language-Detection",
+      "license": "MIT",
+      "scope": "ASL Alphabet A-Z (26 classes)",
+      "url": "https://github.com/AkramOM606/American-Sign-Language-Detection"
+    },
+    {
+      "name": "ardamavi/Sign-Language-Digits-Dataset",
+      "license": "Apache-2.0",
+      "scope": "ASL Digits 0-9 (10 classes), landmarks extracted via MediaPipe HandLandmarker",
+      "url": "https://github.com/ardamavi/Sign-Language-Digits-Dataset"
+    }
+  ],
+  "scope_note": "Covers static American Sign Language (ASL) fingerspelling A-Z and digits 0-9. Dynamic ASL signs involving motion trajectories (e.g., J, Z motion arcs and dynamic conversational phrases) require temporal video sequence modeling."
+}
